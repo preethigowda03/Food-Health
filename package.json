@@ -1,0 +1,13 @@
+{
+  "name": "food-and-health",
+  "version": "1.0.0",
+  "description": "**A Highly Innovative, AI-Powered Nutritional Guide for the Modern Indian Student**",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
